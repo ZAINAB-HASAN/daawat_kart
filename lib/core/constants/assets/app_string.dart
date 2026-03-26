@@ -1,0 +1,14 @@
+class AppString {
+  static const String splashText = "Hassle-Free Party & Food Service 🍔";
+  static const String login = "Login";
+  static const String mobNum = "Mobile Number";
+  static const String enterOTP = "Enter OTP";
+  static const String getOTP = "Get OTP";
+  static const String otp = "OTP";
+  static const String sendOTP = "Send OTP";
+  static const String or = "OR";
+  static const String hintForMobileNumber = "xxx-xxx-xxxx";
+  static const String indianCodeForMobile = "+91 ";
+  static const String welcome = "Welcome 👋";
+  static const String continueWithGoogle = "Continue With Google";
+}
