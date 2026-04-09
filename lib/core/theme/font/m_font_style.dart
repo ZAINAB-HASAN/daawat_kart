@@ -19,6 +19,13 @@ TextStyle mTextStyle14({
   );
 }
 
+TextStyle mTextStyle16({
+  Color textColor = Colors.black,
+  FontWeight mFontWeight = FontWeight.normal,
+}) {
+  return TextStyle(color: textColor, fontWeight: mFontWeight, fontSize: 16);
+}
+
 TextStyle mTextStyle22({
   Color textColor = Colors.black,
   FontWeight mFontWeight = FontWeight.normal,

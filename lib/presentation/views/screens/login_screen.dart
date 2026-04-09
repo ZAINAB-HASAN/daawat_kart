@@ -14,7 +14,9 @@ class LoginScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(title: Text(AppString.login),centerTitle: true,),
+      backgroundColor: AppColors.lightYellowBgColor,
+
+      appBar: AppBar(title: Text(AppString.login),centerTitle: true,backgroundColor: AppColors.lightYellowBgColor,),
       body: SafeArea(
         child: LayoutBuilder(
           builder: (context, constraints) {
@@ -61,6 +63,7 @@ class LoginScreen extends StatelessWidget {
                       // OTP BUTTON
                       CustomButton(
                         title: AppString.sendOTP,
+                        width: double.infinity,
                         onTap: () => Get.offAndToNamed(RouteName.otpScreen),
                       ),
                       SizedBox(height: 20),
@@ -80,6 +83,7 @@ class LoginScreen extends StatelessWidget {
 
                       /// GOOGLE BUTTON
                       CustomButton(
+                        width: double.infinity,
                         title: AppString.continueWithGoogle,
                         type: ButtonType.outline,
                         borderColor: AppColors.maroonTextColor,

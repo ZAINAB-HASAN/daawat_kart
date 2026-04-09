@@ -1,4 +1,5 @@
 import 'package:daawat_kart/core/theme/color/app_colors.dart';
+import 'package:daawat_kart/core/theme/font/m_font_style.dart';
 import 'package:flutter/material.dart';
 
 enum ButtonType { filled, outline }
@@ -13,6 +14,7 @@ class CustomButton extends StatelessWidget {
   final Color textColor;
   final double borderRadius;
   final double height;
+  final double? width;
   final Widget? icon;
 
   const CustomButton({
@@ -26,6 +28,7 @@ class CustomButton extends StatelessWidget {
     this.textColor = AppColors.lightYellowBgColor,
     this.borderRadius = 12,
     this.height = 50,
+    this.width,
     this.icon,
   });
 
@@ -34,7 +37,7 @@ class CustomButton extends StatelessWidget {
     final isOutline = type == ButtonType.outline;
 
     return SizedBox(
-      width: double.infinity,
+      width: width,
       height: height,
       child: ElevatedButton(
         onPressed: isLoading ? null : onTap,
@@ -62,17 +65,19 @@ class CustomButton extends StatelessWidget {
         )
             : Row(
           mainAxisAlignment: MainAxisAlignment.center,
+          mainAxisSize: MainAxisSize.max,
           children: [
             if (icon != null) ...[
               icon!,
               SizedBox(width: 8),
             ],
-            Text(
-              title,
-              style: TextStyle(
-                color: isOutline ? borderColor : textColor,
-                fontSize: 16,
-                fontWeight: FontWeight.w600,
+            Flexible(
+              child: Text(
+                title,
+                style: mTextStyle16(
+                  textColor: isOutline ? borderColor : textColor,
+                  mFontWeight: FontWeight.w600,
+                ),
               ),
             ),
           ],
